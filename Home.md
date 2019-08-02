@@ -4,7 +4,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 ## Contenido
 
-- [Push Notifications](#push-notifications)
+- [Push Notifications](https://github.com/andes/mobile-app/wiki/Push-Notifications)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
